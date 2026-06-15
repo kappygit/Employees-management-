@@ -1,0 +1,7 @@
+/* ---- Employee Manager layout ---- */
+
+.manager {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}

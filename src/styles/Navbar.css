@@ -1,0 +1,14 @@
+/* ---- Navbar ---- */
+
+.navbar {
+  background-color: #2563eb;
+  color: #ffffff;
+  padding: 16px 24px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+}
+
+.navbar-brand {
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}

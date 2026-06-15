@@ -1,0 +1,45 @@
+/* ---- Employee Row + action buttons ---- */
+
+.employee-row:nth-child(even) {
+  background-color: #f5f9ff;
+}
+
+.employee-row:hover {
+  background-color: #eaf2ff;
+}
+
+.row-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.btn {
+  border-radius: 5px;
+  padding: 7px 14px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+/* Edit = solid blue */
+.btn-edit {
+  background-color: #2563eb;
+  color: #ffffff;
+  border: 1px solid #2563eb;
+}
+
+.btn-edit:hover {
+  background-color: #1d4ed8;
+}
+
+/* Delete = outlined blue (kept on-theme: blue & white) */
+.btn-delete {
+  background-color: #ffffff;
+  color: #2563eb;
+  border: 1px solid #2563eb;
+}
+
+.btn-delete:hover {
+  background-color: #eaf2ff;
+}
